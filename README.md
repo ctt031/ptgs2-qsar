@@ -170,7 +170,17 @@ separately, so that this repository stays small enough to deploy.
 Citation metadata is in [`CITATION.cff`](CITATION.cff). If you use this model, please cite
 the article and the archived software release.
 
-## 👨‍💻 Contact
+## 👨‍💻 Authors and contact
 
-Questions about the model or requests for re-analysis: corresponding author of the
-manuscript. Bug reports and feature requests are welcome as GitHub issues.
+Toutou Chen¹, Weiqing Qian¹, Xiaohan Cao¹, Yuyang Su¹, Meng Zhu¹ˌ³, Ziyu Gao¹ˌ²,
+Yan Liao¹, Huixue Zhao²\*, Xiaocan Lei¹\*
+
+¹ Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School,
+University of South China, Hengyang 421001, Hunan, China
+² Clinical Microbiology Laboratory, Affiliated Hengyang Hospital of Hunan Normal University
+& Hengyang Central Hospital, Hengyang 421001, Hunan, China
+³ School of Stomatology, Hunan University of Chinese Medicine, Changsha 410208, Hunan, China
+
+Chen and Qian contributed equally; Zhao and Lei are the corresponding authors.
+Questions about the model or requests for re-analysis should be addressed to the
+corresponding authors. Bug reports and feature requests are welcome as GitHub issues.

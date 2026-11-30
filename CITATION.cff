@@ -12,15 +12,40 @@ license: MIT
 license-url: "https://opensource.org/licenses/MIT"
 repository-code: "https://github.com/ctt031/ptgs2-qsar"
 url: "https://github.com/ctt031/ptgs2-qsar"
+notes: >-
+  Toutou Chen and Weiqing Qian contributed equally to this work.
+  Huixue Zhao and Xiaocan Lei are the corresponding authors.
 
-# TODO before publishing: replace the placeholder author block with the real
-# author list (same order as the manuscript), and add the Zenodo DOI under
-# identifiers once the first release has been archived.
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
-    affiliation: "Hengyang Medical School, University of South China"
+  - family-names: "Chen"
+    given-names: "Toutou"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
+  - family-names: "Qian"
+    given-names: "Weiqing"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
+  - family-names: "Cao"
+    given-names: "Xiaohan"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
+  - family-names: "Su"
+    given-names: "Yuyang"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
+  - family-names: "Zhu"
+    given-names: "Meng"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China; School of Stomatology, Hunan University of Chinese Medicine, Changsha 410208, Hunan, China"
+  - family-names: "Gao"
+    given-names: "Ziyu"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China; Clinical Microbiology Laboratory, Affiliated Hengyang Hospital of Hunan Normal University & Hengyang Central Hospital, Hengyang 421001, Hunan, China"
+  - family-names: "Liao"
+    given-names: "Yan"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
+  - family-names: "Zhao"
+    given-names: "Huixue"
+    affiliation: "Clinical Microbiology Laboratory, Affiliated Hengyang Hospital of Hunan Normal University & Hengyang Central Hospital, Hengyang 421001, Hunan, China"
+  - family-names: "Lei"
+    given-names: "Xiaocan"
+    affiliation: "Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School, University of South China, Hengyang 421001, Hunan, China"
 
+# Add the Zenodo DOI here once the first release has been archived:
 # identifiers:
 #   - type: doi
 #     value: "10.5281/zenodo.XXXXXXX"
@@ -31,8 +56,24 @@ preferred-citation:
     An Integrative Bioinformatics and Computational Analysis of Potential Molecular
     Targets and Mechanisms of Abelmoschus manihot (L.) Medik. in Podocyte Injury
   authors:
-    - family-names: "TODO"
-      given-names: "TODO"
-  journal: "TODO"
+    - family-names: "Chen"
+      given-names: "Toutou"
+    - family-names: "Qian"
+      given-names: "Weiqing"
+    - family-names: "Cao"
+      given-names: "Xiaohan"
+    - family-names: "Su"
+      given-names: "Yuyang"
+    - family-names: "Zhu"
+      given-names: "Meng"
+    - family-names: "Gao"
+      given-names: "Ziyu"
+    - family-names: "Liao"
+      given-names: "Yan"
+    - family-names: "Zhao"
+      given-names: "Huixue"
+    - family-names: "Lei"
+      given-names: "Xiaocan"
   year: 2026
-  # doi: "TODO"
+  # journal: ""      # fill in once the article is accepted
+  # doi: "10.xxxx/xxxxx"
