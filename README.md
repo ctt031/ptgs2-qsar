@@ -172,7 +172,7 @@ the article and the archived software release.
 
 ## 👨‍💻 Authors and contact
 
-Toutou Chen¹, Weiqing Qian¹, Xiaohan Cao¹, Yuyang Su¹, Meng Zhu¹ˌ³, Ziyu Gao¹ˌ²,
+Toutou Chen¹, Weiqing Qian¹, Xiaohan Cao¹, Yuyang Su¹, Meng Zhu¹,³, Ziyu Gao¹,²,
 Yan Liao¹, Huixue Zhao²\*, Xiaocan Lei¹\*
 
 ¹ Clinical Anatomy and Reproductive Medicine Application Institute, Hengyang Medical School,
