@@ -1,0 +1,71 @@
+{
+  "target": "PTGS2 / COX-2 (CHEMBL230, P35354)",
+  "n_total": 3247,
+  "n_train": 2598,
+  "n_test": 649,
+  "n_features_initial": 985,
+  "n_features_after_filter": 894,
+  "n_features_selected": 15,
+  "selected_features": [
+    "2D_MinPartialCharge",
+    "2D_SlogP_VSA8",
+    "2D_VSA_EState2",
+    "2D_BCUT2D_LOGPLOW",
+    "2D_MaxAbsEStateIndex",
+    "2D_BCUT2D_MWLOW",
+    "2D_BCUT2D_CHGHI",
+    "2D_MolLogP",
+    "2D_SPS",
+    "2D_MinEStateIndex",
+    "2D_BCUT2D_MRHI",
+    "2D_FpDensityMorgan3",
+    "2D_VSA_EState4",
+    "2D_BCUT2D_MRLOW",
+    "2D_AvgIpc"
+  ],
+  "best_model": "RF",
+  "metrics": {
+    "RF": {
+      "Q2_CV": 0.43415498958411103,
+      "RMSE_CV": 0.8411258919825663,
+      "R2_test": 0.6306144266463337,
+      "RMSE_test": 0.6892820844110457,
+      "MAE_test": 0.48919873437015937
+    },
+    "XGBoost": {
+      "Q2_CV": 0.40910117030234994,
+      "RMSE_CV": 0.859545401961012,
+      "R2_test": 0.6143847883007794,
+      "RMSE_test": 0.7042617548286987,
+      "MAE_test": 0.514471532726407
+    },
+    "PLS": {
+      "Q2_CV": 0.06753724920415094,
+      "RMSE_CV": 1.0797619085949681,
+      "R2_test": 0.09384382328575813,
+      "RMSE_test": 1.0795892546718866,
+      "MAE_test": 0.8726836206148904
+    }
+  },
+  "h_star": 0.018475750577367205,
+  "h_star_reference_0.56": 0.56,
+  "knn_threshold_95pct": 2.443162237522565,
+  "y_randomization_mean_Q2": -0.07996878227286329,
+  "y_randomization_max_Q2": -0.04538468967631548,
+  "pIC50_range": [
+    4.0,
+    10.698970004336019
+  ],
+  "flavonoid_subgroup": {
+    "n_flavonoid_train": 53,
+    "R2_CV_flavonoid": 0.1559477827387854,
+    "RMSE_CV_flavonoid": 1.084088190042912,
+    "RMSE_CV_rest": 0.8353153363115781,
+    "bias_flavonoid": 0.22619696689978494
+  },
+  "prediction_interval": {
+    "t_value": 1.9608831808057698,
+    "dof": 2582,
+    "formula": "t(0.975,dof)*RMSE_test*sqrt(1+h)"
+  }
+}

@@ -1,0 +1,9 @@
+# Runtime dependencies for the Streamlit application only.
+# RDKit wheels bundle their own chemistry toolkit; no Java or PaDEL install is needed.
+streamlit>=1.40
+rdkit>=2023.9
+scikit-learn>=1.3
+joblib>=1.3
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0

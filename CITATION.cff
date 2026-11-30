@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this model or application, please cite both the software and the accompanying article."
+title: "ptgs2-qsar: PTGS2 (COX-2) bioactivity predictor and applicability-domain dashboard"
+abstract: >-
+  A Streamlit application and the accompanying Random Forest model for predicting
+  PTGS2 (COX-2) inhibitory potency (pIC50) from 985 two-dimensional descriptors
+  reduced to 15, together with a three-criteria applicability-domain verdict
+  (leverage, 5-nearest-neighbour distance, and a class-conditional rule).
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+repository-code: "https://github.com/ctt031/ptgs2-qsar"
+url: "https://github.com/ctt031/ptgs2-qsar"
+
+# TODO before publishing: replace the placeholder author block with the real
+# author list (same order as the manuscript), and add the Zenodo DOI under
+# identifiers once the first release has been archived.
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    affiliation: "Hengyang Medical School, University of South China"
+
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+
+preferred-citation:
+  type: article
+  title: >-
+    An Integrative Bioinformatics and Computational Analysis of Potential Molecular
+    Targets and Mechanisms of Abelmoschus manihot (L.) Medik. in Podocyte Injury
+  authors:
+    - family-names: "TODO"
+      given-names: "TODO"
+  journal: "TODO"
+  year: 2026
+  # doi: "TODO"
