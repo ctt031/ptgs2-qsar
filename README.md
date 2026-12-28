@@ -7,7 +7,7 @@ Random Forest model built on **15 two-dimensional descriptors**, and reports a
 
 Built as the computational companion to *"An Integrative Bioinformatics and Computational
 Analysis of Potential Molecular Targets and Mechanisms of Abelmoschus manihot (L.) Medik.
-in Podocyte Injury"* (Section 3.7).
+in Podocyte Injury"* (Section 3.5).
 
 > **Intended use:** computational triage only. Predictions do not replace experimental
 > measurement and should not be used to rank close analogues. See [Limitations](#-limitations).
