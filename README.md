@@ -40,6 +40,7 @@ in Podocyte Injury"* (Section 3.5).
 │   ├── ptgs2_model_summary.json        # metrics for RF / XGBoost / PLS
 │   └── ptgs2_scaffold_class_table.csv  # per-class size and internal CV R²
 ├── data/
+│   ├── ptgs2_desc_train.csv.gz         # curated PTGS2 training set, 3,247 compounds (gzipped CSV)
 │   └── example_query.csv               # the 18 query compounds of the manuscript
 ├── LICENSE                             # MIT (code)
 └── LICENSE-DATA                        # CC BY 4.0 (model weights, tables)
@@ -109,6 +110,19 @@ Celecoxib,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1
 Quercetin,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12
 Rutin,C[C@@H]1O[C@@H](OC[C@H]2O[C@@H](Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O
 ```
+
+---
+
+## 📚 Training Set
+
+`data/ptgs2_desc_train.csv.gz` is the curated training set used to fit the model: 3,247
+human PTGS2 inhibitors retrieved from ChEMBL release 33 and PubChem, with activity
+expressed as pIC50. Each row contains the SMILES string, the pIC50 value and the 985
+RDKit 2D descriptors computed by `scripts/ptgs2_feat.py`. Decompress with
+`gzip -d data/ptgs2_desc_train.csv.gz` before reading.
+
+The bioactivity records are derived from public sources (ChEMBL 33, CHEMBL230; PubChem);
+see `LICENSE-DATA` for the terms that apply to this file.
 
 ---
 

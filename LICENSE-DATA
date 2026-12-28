@@ -2,7 +2,8 @@ Data and model weights — CC BY 4.0
 ===================================
 
 Applies to: models/ptgs2_rf.joblib, models/ptgs2_rf_meta.json,
-            results/*.json, results/*.csv, data/example_query.csv
+            results/*.json, results/*.csv, data/example_query.csv,
+            data/ptgs2_desc_train.csv.gz
 
 These files are licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0).
